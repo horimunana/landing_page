@@ -1,0 +1,39 @@
+.spend-image-content{
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+/* place content */
+
+.spent-content{
+    width: 600px;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    /* justify-content: flex-start; */
+    align-items: flex-start;
+}
+.spent-content > h1{
+
+  color: var(--color-grey-10);
+  font-size: 25;
+  font-weight: 600;
+  line-height: 1.2;
+
+}
+.spent-content > p{
+   color: var(--color-grey-10);
+   font-size: 12px;
+}
+
+.spent-content > button{
+    border: none;
+    padding: 1.2rem 2.5rem;
+   background: rgb(98, 218, 98);
+   color: #fffefe;
+   border-radius: 6px;
+}
+.spent-content > button:hover{
+   background: rgb(104, 233, 104); 
+}
